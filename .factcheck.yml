@@ -1,0 +1,6 @@
+# All settings: https://github.com/RyMB-007/market-data-fact-checker/blob/main/examples/factcheck.yml
+fail_on: high
+
+datasets:
+  - path: "data/**"
+    calendar: NYSE
